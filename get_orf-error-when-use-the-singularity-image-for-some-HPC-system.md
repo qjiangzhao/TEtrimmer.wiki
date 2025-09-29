@@ -1,4 +1,4 @@
-### TEtrimmer `getorf` Error (Error code 1)
+# TEtrimmer `getorf` Error (Error code 1)
 
 ## Error Log Example
 When running TEtrimmer inside **Singularity** on some HPC systems, you may encounter errors like:
