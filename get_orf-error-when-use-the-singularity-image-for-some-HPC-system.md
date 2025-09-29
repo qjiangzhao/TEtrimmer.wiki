@@ -41,7 +41,7 @@ singularity exec --cleanenv --writable-tmpfs \
   -o /output \
   --pfam_dir /pfam \
   -t 2 --classify_all --dedup
-
+```
 
 ##Explanation
 
